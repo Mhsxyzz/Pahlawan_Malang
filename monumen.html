@@ -1,0 +1,588 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jejak Pahlawan</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;700&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      /* Mengganti font-family */
+      font-family: 'Poppins', sans-serif;
+      background-color: #FAF2E7;
+      color: #333;
+    }
+
+    header {
+      background-color: #250604;
+      color: #fff;
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-left: 5px;
+    }
+
+    .header-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #fff;
+    }
+
+    header h1 {
+      font-size: 18px;
+      letter-spacing: 1px;
+      /* Mengganti font-family */
+      font-family: 'Poppins', sans-serif;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+      font-size: small;
+    }
+
+    nav ul li {
+      margin-left: 45px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+      /* Mengganti font-family */
+      font-family: 'Poppins', sans-serif;
+    }
+
+    nav ul li a:hover {
+      color: #fff;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .hero h1 {
+      font-size: 28px;
+      margin-bottom: 15px;
+    }
+
+    .hero-text {
+      max-width: 700px;
+      margin: auto;
+      margin-top: 171px;
+      font-size: 20px;
+    }
+
+    .hero-images {
+      display: flex;
+      justify-content: space-between;
+      margin: 40px auto;
+      max-width: 80%;
+    }
+
+    .hero-images img {
+      width: 32%;
+      border-radius: 4px;
+    }
+
+    .dark-section {
+      background-color: #2a0000;
+      color: white;
+      padding: 131px 29px;
+      margin-top: 220px;
+      text-align: center;
+      font-size: 32px;
+    }
+
+    h2.section-title {
+      text-align: center;
+      margin-top: 83px;
+      font-size: 40px;
+    }
+
+    .monumen-grid {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      padding: 100px 60px;
+      gap: 40px;
+    }
+
+    .monumen-2 {
+      /* Mengganti font-family */
+      font-family: 'Poppins', sans-serif;
+      color: #fff;
+      font-size: 20px;
+      line-height: 1.6;
+      margin-top: 50px;
+    }
+
+    .card {
+      width: 359px;
+      text-align: center;
+    }
+
+    .card img {
+      width: 359px;
+      height: 441px;
+      object-fit: cover;
+      border-radius: 0px;
+      margin-top: 35px;
+      margin-right: 118px;
+    }
+
+    .card-title {
+      margin-top: 24px;
+      font-size: 20px;
+    }
+
+    .card-text {
+      font-size: 16px;
+      max-width: 360px;
+      margin: 31px auto 0 auto;
+      text-align: center;
+    }
+
+    .card-text1 {
+      font-size: 16px;
+      max-width: 360px;
+      margin: 54px auto 0 auto;
+      text-align: center;
+    }
+
+    .card-text2 {
+      font-size: 16px;
+      max-width: 360px;
+      margin: 54px auto 0 auto;
+      text-align: center;
+    }
+
+    .footer-top {
+      background-color: #2a0000;
+      color: white;
+      padding: 60px 40px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .footer-top .ft-text {
+      width: 55%;
+      font-size: 20px;
+      line-height: 1.6;
+      display: flex;
+      flex-direction: column;
+      gap: 84px;
+      margin-top: -225px;
+    }
+
+    .footer-top .monumen-2 {
+      margin-top: 0;
+      font-size: 20px;
+      line-height: 1.6;
+      color: #fff;
+    }
+
+    .footer-top img {
+      width: 40%;
+      border-radius: 0;
+      margin-right: 15px;
+    }
+
+    footer {
+      background-color: #2a0000;
+      color: white;
+      padding: 0px 0px;
+      font-size: 14px;
+    }
+
+    .footer-container {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 40px;
+    }
+
+    .footer-logo img {
+      width: 80px;
+      border-radius: 50%;
+      margin-bottom: 10px;
+    }
+
+    .footer-logo-img {
+      width: 100px;
+      height: auto;
+      margin-bottom: 10px;
+      border-radius: 100%;
+      border: 0px solid #fff;
+    }
+
+    .footer-columns {
+      display: flex;
+      justify-content: space-between;
+      flex: 1;
+      gap: 40px;
+    }
+
+    .footer-columns h4 {
+      margin-bottom: 12px;
+      font-size: 16px;
+    }
+
+    .footer-columns ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-columns ul li {
+      margin-bottom: 6px;
+    }
+
+    .footer-columns a {
+      color: white;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+
+    .footer-columns a:hover {
+      text-decoration: underline;
+    }
+
+    footer .footer-grid {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    footer .col {
+      width: 23%;
+    }
+
+    footer a {
+      color: white;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    footer .bottom {
+      text-align: center;
+      margin-bottom: 430px;
+      margin-top: 0px;
+      padding-top: 15px;
+      font-size: 12px;
+    }
+
+    .quote .main-title {
+      font-size: 48px;
+      margin-top: 0;
+      line-height: 1.2;
+      margin-left: auto;
+      margin-right: auto;
+      display: inline-block;
+      white-space: nowrap;
+      font-weight: normal;
+    }
+
+    .quote {
+      text-align: center;
+      margin-top: 50px;
+      margin-bottom: 20px;
+    }
+
+    .hero {
+      position: relative;
+      text-align: center;
+      padding: 100px 20px;
+      background-color: #FAF2E7;
+      max-width: 100%;
+      overflow: visible;
+    }
+
+    .hero-wrapper {
+      position: 0px;
+      display: inline-block;
+      text-align: center;
+    }
+
+    .hero-img {
+      position: absolute;
+      width: 200px;
+      height: auto;
+      border-radius: 0px;
+      object-fit: cover;
+      border: 0px solid #fff;
+      box-shadow: 0 0px 0px rgba(0, 0, 0, 0.2);
+    }
+
+    .footer-frame {
+      margin: 0px auto;
+      max-width: 1200px;
+    }
+
+    .footer-container {
+      padding: 48px 0px;
+      text-align: center;
+      color: #ffffff;
+    }
+
+    .footer-container h2 {
+      margin-top: 30px;
+      font-weight: 400;
+      color: #ffffff;
+      text-align: center;
+      width: 100%;
+    }
+
+    .footer-container hr {
+      margin: 25px auto 40px;
+      width: 90%;
+      border: none;
+      border-top: 1px solid #ffffff;
+    }
+
+    .footer-columns {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 60px;
+      text-align: left;
+    }
+
+    .footer-col {
+      flex: 1;
+      font-size: 14px;
+      line-height: 1.8;
+      color: #ffffff;
+    }
+
+    .footer-col .title {
+      font-weight: bold;
+      margin-bottom: 6px;
+      color: #ffffff;
+    }
+
+    .logo-col {
+      max-width: 120px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .logo {
+      width: 70px;
+      height: 70px;
+      background-image: url("logo.jpg");
+      background-size: contain;
+      background-position: center;
+      background-repeat: no-repeat;
+      margin-bottom: 5px;
+      border-radius: 50%;
+    }
+
+    .copy {
+      font-size: 12px;
+      color: #ffffff;
+    }
+
+    .footer-col a {
+      display: block;
+      text-decoration: none;
+      color: #ffffff;
+      transition: 0.3s;
+    }
+
+    .footer-col a:hover {
+      color: #f7efe6;
+    }
+
+    .hero-img.kanan {
+      position: absolute;
+      top: 0;
+      right: 80px;
+      width: 300.84px;
+      height: 331px;
+      margin-right: -61px;
+      border-radius: 0px;
+      object-fit: cover;
+      border: 0px solid #fff;
+      box-shadow: 0 0px 0px rgba(0, 0, 0, 0.2);
+    }
+
+    .hero-img.kiri {
+      bottom: 0px;
+      left: 80px;
+      z-index: 25;
+      width: 306px;
+      height: 425px;
+      top: 450px;
+    }
+
+    @media (max-width: 900px) {
+      .hero-img {
+        display: none;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="header-left">
+      <img src="images/logopjbl.jpg" alt="Logo Jejak Pahlawan" class="header-logo">
+      <h1>Jejak Pahlawan</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="landingpage.index.html">Beranda</a></li>
+        <li><a href="halamanpahlawan.html">Halaman Pahlawan</a></li>
+        <li><a href="tentangweb.html">Tentang Web</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero-wrapper">
+
+      <img src="images/gambarkiribawah.jpg" alt="Monumen kiri" class="hero-img kiri">
+
+      <div class="quote">
+        <div class="main-title">Monumen Pahlawan Malang</div>
+        <p class="hero-text">
+          Menelusuri jejak sejarah melalui monumen yang menjadi saksi perjuangan, sekaligus
+          pengingat abadi akan semangat dan pengorbanan para pejuang bangsa di Malang.
+        </p>
+
+        <div class="hero-images">
+          <img src="images/monumen1.jpg" alt="">
+          <img src="images/monumen2.jpg" alt="">
+          <img src="images/monumen3.jpg" alt="">
+          <img src="images/gambarkananatas.jpg" alt="Monumen kanan" class="hero-img kanan">
+        </div>
+  </section>
+
+  <div class="dark-section">
+    Menghormati masa lalu, menyalakan semangat masa depan.
+  </div>
+
+  <h2 class="section-title">Monumen Pahlawan Malang</h2>
+
+  <div class="monumen-grid">
+    <div class="card">
+      <img src="images/kemanunggalanrakyat.jpg">
+      <div class="card-title">MONUMEN KEUNGGULAN ABRI DAN RAKYAT</div>
+      <div class="card-text">
+        Monumen Kemanunggalan TNI dan Rakyat di pojok Lapangan Rampal, Kota Malang, menggambarkan persatuan TNI dan rakyat. Patung ini menampilkan empat figur: tentara (pertahanan), tokoh agama (spiritual), pelajar (pendidikan), dan petani (rakyat). Monumen ini menjadi simbol bahwa kemerdekaan dan persatuan lahir dari peran semua elemen masyarakat.
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/tmpsuropati.jpg">
+      <div class="card-title">MONUMEN TMP SUROPATI</div>
+      <div class="card-text1">
+        Patung tersebut dikenal sebagai Monumen Perjuangan TMP Batu. Monumen ini diresmikan pada tanggal 10 Agustus 1976 dan dibangun untuk mengenang para pejuang yang gugur dan dimakamkan di sana. Di bagian bawah monumen terdapat prasasti yang memuat puisi dari Chairil Anwar.
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="images/patungtrip.jpg">
+      <div class="card-title">MONUMEN PATUNG TRIP</div>
+      <div class="card-text2">
+        Monumen ini didirikan untuk mengenang perjuangan dan pengorbanan para pejuang yang tergabung dalam Tentara Republik Indonesia Pelajar (TRIP) dalam pertempuran melawan Belanda. Dahulu, tempat ini merupakan kuburan massal bagi para pejuang tersebut.
+      </div>
+    </div>
+  </div>
+
+
+  <div class="footer-top">
+    <div class="ft-text">
+      Monumen pahlawan bukan hanya batu dan patung, melainkan simbol pengorbanan yang tak ternilai.
+      Di sinilah kita belajar menghargai jasa mereka dan menjaga semangat perjuangan tetap hidup.
+
+      <p class="monumen-2">
+        Monumen dan kisah pahlawan adalah warisan berharga yang harus selalu kita jaga.
+      </p>
+    </div>
+    <img src="images/soekarnohatta.jpg">
+  </div>
+
+  <footer>
+    <div class="frame">
+      <footer class="footer" role="contentinfo">
+        <footer class="footer-frame">
+          <div class="footer-container">
+
+            <h2>Menjaga jejak sejarah, menghidupkan semangat perjuangan.</h2>
+            <hr>
+
+            <div class="footer-columns">
+
+              <div class="footer-col logo-col">
+                <img src="images/logopjbl.jpg" alt="Logo Pahlawan" class="footer-logo-img">
+                <p class="copy">©Pahlawan2025</p>
+              </div>
+
+              <div class="footer-col">
+                <p class="title">Layanan</p>
+                <a>Pahlawan Asal Kota Malang</a>
+                <a>Monumen Pahlawan Malang</a>
+                <a>Tentang Web</a>
+                <a>Sumber Publikasi</a>
+              </div>
+
+              <div class="footer-col">
+                <p class="title">Hubungi Kami</p>
+                <p>+62 821 4251 1073</p>
+                <p>rayhanathallah47@gmail.com</p>
+                <p>Jl. Tanimbar No.22, Kasin, Kec. Klojen, Kota Malang, Jawa Timur Indonesia</p>
+              </div>
+
+              <div class="footer-col">
+                <p class="title">Apa yang mungkin kamu cari di web ini ?</p>
+                <a>Biografi Pahlawan</a>
+                <a>Hamid Rusdi</a>
+                <a>K.H. Masjkur</a>
+                <a>Abdul Manan Wijaya</a>
+                <a>Abdul Gani</a>
+                <a>Kacung Permadi</a>
+              </div>
+
+              <div class="footer-col">
+                <p class="title">Jasa dan Pencapaian pahlawan</p>
+                <a>Hamid Rusdi</a>
+                <a>K.H. Masjkur</a>
+                <a>Abdul Manan Wijaya</a>
+                <a>Abdul Gani</a>
+                <a>Kacung Permadi</a>
+              </div>
+        </footer>
+
+</body>
+
+</html>

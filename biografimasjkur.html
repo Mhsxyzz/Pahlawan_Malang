@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Biografi K.H MASJKUR</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    p { 
+    display: block; 
+    margin-left: 0px;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #f9f2e7;
+      color: #2c1c18;
+      line-height: 1.7;
+    }
+
+    header {
+      background-color: #250604;
+      color: #fff;
+      padding: 20px 60px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .header-left {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-left: 5px;
+    }
+
+    .header-logo {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid #fff;
+    }
+
+    header h1 {
+      font-size: 28px;
+      letter-spacing: 1px;
+      font-family: 'Fenix', serif;
+    }
+
+    nav ul {
+      display: flex;
+      list-style: none;
+    }
+
+    nav ul li {
+      margin-left: 45px;
+    }
+
+    nav ul li a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: 500;
+      transition: 0.3s;
+      font-family: 'Fenix', serif;
+    }
+
+    nav ul li a:hover {
+      color: #fff;
+    }
+
+    .text-bio-awal {
+  font-size: 1rem;
+  text-align: justify;
+  margin-left: 147px;   
+  margin-right: 20px;
+  line-height: 1.9;
+}
+
+.text-bio-lanjut {
+  font-size: 1rem;
+  text-align: justify;
+  margin-left: 3px;   
+  margin-right: 20px;
+  line-height: 1.9;
+}
+
+
+    .judul {
+      padding: 80px 10% 40px;
+      background-color: #f9f2e7;
+    }
+
+    .judul h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.5rem;
+      letter-spacing: 3px;
+    }
+
+    .judul h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      margin-top: 5px;
+      color: #2c1c18;
+    }
+
+    .intro {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 40px;
+  margin-top: 40px;
+  position: relative;
+}
+
+.intro-text {
+  flex: 1;
+  max-width: 55%;
+}
+
+.intro-img {
+  flex: 0 0 40%;
+  display: flex;
+  justify-content: flex-end;
+  position: relative;
+}
+
+.intro-img::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 618.5px;
+  height: 241px;
+  background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 610 241"><path d="M611.725 0H101.265C69.9558 0 42.821 21.6836 35.9152 52.2217L0.677185 208.045C-3.14191 224.933 9.69769 241 27.0122 241H611.725V0Z" fill="%233B0908"/></svg>')
+    no-repeat center / cover;
+  z-index: 1;
+  border-radius: 0;
+}
+
+.intro-img img {
+  position: relative;
+  z-index: 2;
+  width: 333px;
+  height: 333px;
+  margin-right: 96px; 
+  margin-top: -92px; 
+}
+
+
+    .content {
+      width: 80%;
+      margin: 20px auto;
+      font-size: 0.95rem;
+      text-align: justify;
+    }
+
+    .sumber {
+      background-color: #3B0908;
+      color: #fff;
+      width: 979.99px;
+      height: 378.84px;
+      margin: 60px auto -200px; 
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      overflow: hidden;
+      position: relative;
+      overflow: hidden;
+      z-index: 2;
+    }
+
+    .sumber img {
+      width: 40%;
+      height: auto;
+      object-fit: cover;
+    }
+
+    .sumber-content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  text-align: left;
+  line-height: 1.6;
+  font-family: 'Fenix', serif;
+  color: #ffffff;
+}
+
+.sumber-content h3 {
+  font-size: 28px;
+  letter-spacing: 2px;
+  margin-top: -260px;
+  margin-left: 123px;
+  text-transform: uppercase;
+}
+
+.sumber-content a {
+  font-family: 'Nixie One', cursive;
+  color: #ffffff;
+  margin-left: 123px;
+  font-size: 18px;
+  text-decoration: none;
+  border-bottom: 1px solid #ffffff;
+  transition: 0.3s;
+}
+
+.sumber-content a:hover {
+  color: #fff;
+  border-color: #fff;
+}
+
+.sumber-content p {
+  position: absolute;
+  bottom: 12px;               
+  left: calc(40% + 29px);    
+  color: #ffffff;
+  font-style: italic;
+  margin: 0;
+}
+
+
+
+    .galeri {
+      background-color: #250604;
+      color: #fff;
+      text-align: center;
+      padding: 260px 0 60px; 
+      z-index: 1;
+      position: relative;
+      border-top-left-radius: 90px;
+      border-top-right-radius: 90px;
+
+    }
+
+    .galeri p {
+      margin-top: 229px;
+      margin-bottom: 30px;
+      font-size: 0.95rem;
+    }
+
+    .galeri-container {
+      display: flex;
+      justify-content: center;
+      gap: 25px;
+      flex-wrap: wrap;
+    }
+
+    .galeri-container div {
+      text-align: center;
+      width: 120px;
+    }
+
+    .galeri-container img {
+      width: 100%;
+      border-radius: 8px;
+      transition: transform 0.3s ease;
+      cursor: pointer;
+    }
+
+    .galeri-container img:hover {
+      transform: scale(1.05);
+    }
+
+    .galeri-container p {
+      margin-top: 10px;
+      white-space: nowrap;
+      font-size: 0.85rem;
+    }
+
+    /* === FOOTER MAIN === */
+    footer {
+  background-color: #250604;
+  color: white;
+  padding: 0px 0px;
+  font-size: 14px;
+}
+
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 40px;
+}
+
+.footer-logo img {
+  width: 80px;
+  border-radius: 50%;
+  margin-bottom: 10px;
+}
+
+.footer-logo-img {
+  width: 100px;            
+  height: auto;
+  margin-bottom: 10px;
+  border-radius: 100%;      
+  border: 0px solid #fff;  
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: space-between;
+  flex: 1;
+  gap: 40px;
+}
+
+.footer-columns h4 {
+  margin-bottom: 12px;
+  font-size: 16px;
+}
+
+.footer-columns ul {
+  list-style: none;
+  padding: 0;
+}
+
+.footer-columns ul li {
+  margin-bottom: 6px;
+}
+
+.footer-columns a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.footer-columns a:hover {
+  text-decoration: underline;
+}
+    footer .footer-grid {
+      display: flex;
+      justify-content: space-between;
+    }
+
+    footer .col {
+      width: 23%;
+    }
+
+    footer a {
+      color: white;
+      text-decoration: none;
+      display: block;
+      margin-bottom: 6px;
+    }
+
+    footer .bottom {
+      text-align: center;
+      margin-bottom: 430px;
+      margin-top: 0px;
+      padding-top: 15px;
+      font-size: 12px;
+    }
+
+    .quote .main-title {
+    font-size: 48px;
+    margin-top: 0;
+    line-height: 1.2;
+    margin-left: auto;
+    margin-right: auto;
+    display: inline-block;
+    white-space: nowrap; 
+    font-weight: normal;
+}
+
+.quote {
+  text-align: center;
+  margin-top: 50px;
+  margin-bottom: 20px;
+}
+
+.hero {
+  position: relative;
+  text-align: center;
+  padding: 100px 20px;
+  background-color: #FAF2E7;
+  max-width: 100%;
+  overflow: visible;
+}
+
+.hero-wrapper {
+  position: 0px;
+  display: inline-block;
+  text-align: center;
+}
+
+.hero-img {
+  position: absolute;
+  width: 200px;
+  height: auto;
+  border-radius: 0px;
+  object-fit: cover;
+  border: 0px solid #fff;
+  box-shadow: 0 0px 0px rgba(0,0,0,0.2);
+}
+
+.footer-frame {
+  margin: 0px auto;
+  max-width: 1200px;
+}
+
+.footer-container {
+  padding: 48px 0px;
+  text-align: center;
+  color: #ffffff;
+}
+
+.footer-container h2 {
+  margin-top: 30px;
+  font-weight: 400;
+  color: #ffffff;
+  text-align: center; 
+  width: 100%;        
+}
+
+.footer-container hr {
+  margin: 25px auto 40px;
+  width: 90%;
+  border: none;
+  border-top: 1px solid #ffffff;
+}
+
+.footer-columns {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 60px;
+  text-align: left;
+}
+
+.footer-col {
+  flex: 1;
+  font-size: 14px;
+  line-height: 1.8;
+  color: #ffffff;
+}
+
+.footer-col .title {
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #ffffff;
+}
+
+.logo-col {
+  max-width: 120px;
+  text-align: center;     
+  display: flex;
+  flex-direction: column;
+  align-items: center;    
+  justify-content: center;
+}
+
+.logo {
+  width: 70px;
+  height: 70px;
+  background-image: url("logo.jpg");
+  background-size: contain;
+  background-position: center;
+  background-repeat: no-repeat;
+  margin-bottom: 5px;
+  border-radius: 50%;
+}
+
+.copy {
+  font-size: 12px;
+  color: #ffffff;
+}
+
+.footer-col a {
+  display: block;
+  text-decoration: none;
+  color: #ffffff;
+  transition: 0.3s;
+}
+
+.footer-col a:hover {
+  color: #f7efe6;
+}
+
+.svg-kanan {
+  position: absolute;   
+  top: 200px;           
+  right: 0;             
+  width: 600px;       
+  height: auto;
+  overflow: hidden;
+}
+
+.svg-kanan svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+    
+  </style>
+</head>
+<body>
+
+    <header>
+    <div class="header-left">
+      <img src="logopjbl.jpg" alt="Logo Jejak Pahlawan" class="header-logo">
+      <h1>Jejak Pahlawan</h1>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="landingpage.index.html">Beranda</a></li>
+        <li><a href="halamanpahlawan.html">Halaman Pahlawan</a></li>
+        <li><a href="tentangweb.html">Tentang Web</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="judul">
+    <h1>BIOGRAFI</h1>
+    <h2>K.H MASJKUR</h2>
+  </section>
+
+  <section class="intro">
+    <div class="intro-text">
+  <p class="text-bio-awal">
+    K.H. Masjkur, lahir pada 30 Desember 1904, adalah seorang tokoh penting dalam sejarah Indonesia yang dikenal karena perannya di bidang agama, politik, dan militer. Masjkur mengawali pendidikannya di berbagai pesantren terkemuka di Jawa Timur, Jawa Tengah, dan Jawa Barat. 
+  </p>
+</div>
+
+    <div class="intro-img">
+      <img src="masjkurintro.png" alt="Hamid Rusdi">
+    </div>
+  </section>
+
+  <section class="content">
+  <p class="text-bio-lanjut">
+   Pendidikan agamanya ditempa di berbagai pesantren ternama, termasuk Pesantren Tebuireng dan Pesantren Kiai Cholil Bangkalan. Keterlibatannya dalam perjuangan kemerdekaan sangat menonjol; pada masa pendudukan Jepang, ia adalah pendiri Pembela Tanah Air (PETA) di seluruh Jawa—yang menjadi cikal bakal TNI—dan juga tercatat sebagai anggota Badan Penyelidik Usaha-Usaha Persiapan Kemerdekaan (BPUPK). Puncaknya, ia memimpin laskar rakyat Barisan Sabilillah saat Pertempuran 10 November 1945 di Surabaya.<br><br>
+   Karier politik dan pemerintahan K.H. Masjkur didominasi oleh perannya dalam kabinet dan legislatif. Ia menjabat sebagai Menteri Agama Republik Indonesia sebanyak dua periode, yaitu pada tahun 1947–1949 dan kembali pada tahun 1953–1955. Selain itu, ia aktif di badan legislatif, menjadi anggota Komite Nasional Indonesia Pusat (KNIP), anggota DPR RI (1956–1971), hingga menjadi anggota Dewan Pertimbangan Agung (DPA) pada tahun 1968.<br><br>
+   Sepanjang hidupnya, K.H. Masjkur juga merupakan tokoh sentral di organisasi Nahdlatul Ulama (NU), di mana ia pernah menjabat sebagai Ketua Cabang NU Malang (1926–1930), Ketua Umum PB NU (1950–1956), hingga menjadi Mustasyar PB NU. Di bidang pendidikan, ia aktif sebagai Dewan Kurator di Universitas Islam Indonesia (UII) dan Ketua Yayasan Universitas Islam Malang (Unisma). Berbagai posisi strategis lain yang pernah diembannya meliputi Ketua Umum Pusat Sarbumusi dan Ketua Dewan Pertimbangan Pusat PPP, menunjukkan dedikasinya yang panjang dalam kancah keagamaan, politik, dan perjuangan nasional.
+  </p>
+</section>
+
+
+  <section class="sumber">
+    <img src="masjkursumber.jpeg" alt="Hamid Rusdi">
+    <div class="sumber-content">
+      <h3>SUMBER INFORMASI</h3>
+      <a href="https://id.wikipedia.org/wiki/Masjkur" target="_blank">- Wikipedia</a>
+      <p>Foto dihasilkan oleh Lmarena.ai</p>
+    </div>
+  </section>
+
+  <section class="galeri">
+    <p>klik foto untuk masuk ke halaman biografi pahlawan yang mau dituju</p>
+    <div class="galeri-container">
+      <div>
+        <img src="hamidrusdicontainer.jpg" alt="Hamid Rusdi">
+        <p>Hamid Rusdi</p>
+      </div>
+      <div>
+        <img src="masjkurcontainer.jpg" alt="K.H Masjkur">
+        <p>K.H Masjkur</p>
+      </div>
+      <div>
+        <img src="abdulmanancontainer.jpg" alt="Abdul Manan Wijaya">
+        <p>Abdul Manan Wijaya</p>
+      </div>
+      <div>
+        <img src="abdulganicontainer.jpg" alt="Abdul Gani">
+        <p>Abdul Gani</p>
+      </div>
+      <div>
+        <img src="kacungpermadicontainer.jpg" alt="Kacung Permadi">
+        <p>Kacung Permadi</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+  <div class="frame">
+    <footer class="footer" role="contentinfo">
+<footer class="footer-frame">
+  <div class="footer-container">
+
+    <h2>Menjaga jejak sejarah, menghidupkan semangat perjuangan.</h2>
+    <hr>
+
+    <div class="footer-columns">
+
+      <div class="footer-col logo-col">
+    <img src="logopjbl.jpg" alt="Logo Pahlawan" class="footer-logo-img">
+    <p class="copy">©Pahlawan2025</p>
+    </div>
+
+      <div class="footer-col">
+        <p class="title">Layanan</p>
+        <a>Pahlawan Asal Kota Malang</a>
+        <a>Monumen Pahlawan Malang</a>
+        <a>Tentang Web</a>
+        <a>Sumber Publikasi</a>
+      </div>
+
+      <div class="footer-col">
+        <p class="title">Hubungi Kami</p>
+        <p>+62 821 4251 1073</p>
+        <p>aryhansathillah27@gmail.com</p>
+        <p>Jl. Tanimbar No.22, Kasin, Kec. Klojen, Kota Malang, Jawa Timur Indonesia</p>
+      </div>
+
+      <div class="footer-col">
+        <p class="title">Apa yang mungkin kamu cari di web ini ?</p>
+        <a>Biografi Pahlawan</a>
+        <a>Hamid Rusdi</a>
+        <a>K.H. Masjkur</a>
+        <a>Abdul Manan Wijaya</a>
+        <a>Abdul Gani</a>
+        <a>Kacung Permadi</a>
+      </div>
+
+      <div class="footer-col">
+        <p class="title">Jasa dan Pencapaian pahlawan</p>
+        <a>Hamid Rusdi</a>
+        <a>K.H. Masjkur</a>
+        <a>Abdul Manan Wijaya</a>
+        <a>Abdul Gani</a>
+        <a>Kacung Permadi</a>
+      </div>
+</footer>
+
+</body>
+</html>
